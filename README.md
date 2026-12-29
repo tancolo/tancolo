@@ -30,7 +30,7 @@ I'm a classically trained engineer with 13+ years of experience in mobile app de
 
 <br />
 
-Yet in front of AI, the skills I spent years mastering are nothing—AI knows more, builds better, and finishes faster. What I still have in the AI era is curiosity: staying curious about technology, how things work, and what we can build together.
+Yet in front of AI, the skills I spent years mastering are **NOTHING**—AI knows more, builds better, and finishes faster. What I still have in the AI era is curiosity: staying curious about technology, how things work, and what we can build together.
 
 🐦 [X](https://x.com/johntancolo)
 
